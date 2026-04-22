@@ -1,0 +1,7 @@
+Đặc điểm              HQL (Hibernate Query Language)                             Native Query (SQL thuần)
+===============================================================================================================================
+Đối tượng thao tác    Class và Thuộc tính Java (Entity)                          Bảng và Cột trong Database
+-------------------------------------------------------------------------------------------------------------------------------
+Tính phụ thuộc DB     "Độc lập (Chạy tốt trên cả MySQL, Oracle, Postgres...)"    Phụ thuộc vào cú pháp riêng của từng loại DB
+-------------------------------------------------------------------------------------------------------------------------------
+Độ an toàn            Cao hơn nhờ kiểm tra lỗi ngay khi viết code Java           "Thấp, dễ lỗi nếu DB thay đổi tên cột"
